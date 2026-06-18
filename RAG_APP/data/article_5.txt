@@ -1,0 +1,4 @@
+TITLE: "Another installation is already in progress...Error 1618" when installing Autodesk Products
+SOURCE: https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Error-1618-Another-installation-is-already-in-progress-when-installing-Autodesk-Products.html
+
+"Another installation is already in progress...Error 1618" when installing Autodesk Products 

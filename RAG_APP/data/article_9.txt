@@ -1,0 +1,4 @@
+TITLE: "Installation error. An error occurred while preparing for installation" when installing or uninstalling an Autodesk product
+SOURCE: https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/An-Error-occurred-While-installing-the-product-when-you-try-to-install.html
+
+"Installation error. An error occurred while preparing for installation" when installing or uninstalling an Autodesk product 

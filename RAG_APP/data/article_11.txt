@@ -1,0 +1,4 @@
+TITLE: During the installation of Inventor, an Error 1603 is occurring
+SOURCE: https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Error-1603-during-Inventor-install.html
+
+During the installation of Inventor, an Error 1603 is occurring 

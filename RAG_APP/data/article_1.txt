@@ -1,0 +1,4 @@
+TITLE: "Install failed - Error 1603. Fatal error during installation." when installing Autodesk products 2020 or above versions
+SOURCE: https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Install-failed-Error-1603-when-installing-AutoCAD-or-AutoCAD-LT-2022.html
+
+"Install failed - Error 1603. Fatal error during installation." when installing Autodesk products 2020 or above versions 

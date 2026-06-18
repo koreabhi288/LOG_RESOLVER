@@ -1,0 +1,4 @@
+TITLE: "Install error 1618: Another Installation is already in progress. Wait until it completes and try again" while updating Revit from the Autodesk desktop application
+SOURCE: https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Install-error-1618-Another-Installation-is-already-in-progress-Wait-until-it-completes-and-try-again-while-updating-Revit-from-the-Autodesk-desktop-application.html
+
+"Install error 1618: Another Installation is already in progress. Wait until it completes and try again" while updating Revit from the Autodesk desktop application 

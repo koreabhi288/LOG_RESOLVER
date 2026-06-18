@@ -1,0 +1,4 @@
+TITLE: "Failed Installation aborted, Result=1618" during Autodesk Products Installation
+SOURCE: https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Error-1618-during-ACAD-LT-2016-installation-on-Windows-10.html
+
+"Failed Installation aborted, Result=1618" during Autodesk Products Installation 

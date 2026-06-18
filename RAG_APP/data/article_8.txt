@@ -1,0 +1,4 @@
+TITLE: "The install couldn't finish. Error 1618" when installing Revit 2022 or above due to Personal Accelerator for Revit
+SOURCE: https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/The-install-couldn-t-finish-Error-1618-when-installing-Revit-2022-due-to-Personal-Accelerator-for-Revit.html
+
+"The install couldn't finish. Error 1618" when installing Revit 2022 or above due to Personal Accelerator for Revit 

@@ -1,0 +1,4 @@
+TITLE: "Install error 1603: Fatal error during installation" while installing Autodesk software with legacy installer
+SOURCE: https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Error-1603-during-installation-of-Autodesk-software.html
+
+"Install error 1603: Fatal error during installation" while installing Autodesk software with legacy installer 
